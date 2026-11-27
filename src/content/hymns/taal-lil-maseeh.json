@@ -1,0 +1,151 @@
+{
+  "id": "taal-lil-maseeh",
+  "type": "hymn",
+  "columns": 2,
+  "title": {
+    "ar": "تعال للمسيح",
+    "fr": "Viens, Jésus t'attend"
+  },
+  "tags": ["evangelism", "invitation", "repentance", "vanity", "salvation"],
+  "slides": [
+    {
+      "id": "v1",
+      "type": "verse",
+      "number": 1,
+      "content": {
+        "ar": [
+          "مش ممكن يرتاح قلبك",
+          "وانت بعيد عن ربك",
+          "لو ربحت العالم كله",
+          "مش ها يريَّح قلبك",
+          "كل العالم باطل",
+          "كله قبض الريح",
+          "يا اللي عايز يرتاح قلبك",
+          "تعال للمسيح"
+        ],
+        "fr": [
+          "Dans ton cœur, point de repos",
+          "Loin de ton Seigneur",
+          "Ni richesses, ni lingots",
+          "N'apaisent ton cœur",
+          "Tout est vanité",
+          "Poursuite du vent",
+          "Toi qui cherches le repos",
+          "Viens, Jésus t'attend"
+        ]
+      }
+    },
+    {
+      "id": "v2",
+      "type": "verse",
+      "number": 2,
+      "content": {
+        "ar": [
+          "مهما تعمر في الدنيا",
+          "بكرة لا بد تموت",
+          "اوعى الفرصة تضيع منك",
+          "اوعى الفرصة تفوت",
+          "اسمع صوت إلهك تعال للمسيح",
+          "قول له ارحمني أنا الخاطي",
+          "في لحظة تستريح"
+        ]
+      }
+    },
+    {
+      "id": "v3",
+      "type": "verse",
+      "number": 3,
+      "content": {
+        "ar": [
+          "وانت مسافر ع الأبدية",
+          "لا بد تكون وياك",
+          "تذكرة السفر مختومة",
+          "بدم يسوع مولاك",
+          "خدها منه الآن",
+          "لا يفوت الأوان",
+          "ترجع تندم وتضيع منك",
+          "فرصة الغفران"
+        ],
+        "fr": [
+          "Toi qui veux l'Eternité",
+          "As-tu bien prévu",
+          "Un billet d'entrée scellé",
+          "Du Sang de Jésus",
+          "Prends-le maintenant",
+          "Prends-le, il est temps",
+          "N'attends pas, ta vie serait",
+          "Regrets et tourments"
+        ]
+      }
+    },
+    {
+      "id": "v4",
+      "type": "verse",
+      "number": 4,
+      "content": {
+        "ar": [
+          "وانت يا اللي في كورة بعيدة",
+          "بعد ما كنت أمير",
+          "ترجع تشتهي الخرنوب",
+          "اللي بتاكله الخنازير",
+          "كل العالم باطل",
+          "كله أنين ودموع",
+          "مش ممكن يشبع قلبك",
+          "غير الرب يسوع"
+        ],
+        "fr": [
+          "Toi qui, au loin, es parti",
+          "Ton père t'aimait",
+          "Avec les pourceaux, tu vis",
+          "Triste et affamé",
+          "Tout est vanité",
+          "Cris et larmes et pleurs",
+          "Mais Lui seul te rassasie",
+          "Jésus ton Seigneur"
+        ]
+      }
+    },
+    {
+      "id": "v5",
+      "type": "verse",
+      "number": 5,
+      "content": {
+        "ar": [
+          "فكر العدو يشغلني ويهيج الأشرار",
+          "لكن حبيبي إيده تسندني من ورا الستار",
+          "يجيني يسوع البار ينسيني المرار",
+          "أسمع صوته يعزيني وأرنم على القيثار"
+        ]
+      }
+    },
+    {
+      "id": "v6",
+      "type": "verse",
+      "number": 6,
+      "content": {
+        "ar": [
+          "وإن نسيوني كل الناس",
+          "يسوع مش راح ينساني",
+          "اللي أعطاني الخلاص",
+          "ومات علشاني",
+          "عن قريب هايجيني",
+          "للسما يوديني",
+          "أفرح لما أشوف رؤياه",
+          "وينسيني أنيني"
+        ],
+        "fr": [
+          "Quand tous m'auront oublié",
+          "Jésus pense à moi",
+          "Car c'est Lui qui m'a sauvé",
+          "Mort sur une Croix",
+          "Il revient bientôt",
+          "Me prendre Là-Haut",
+          "Oh ma joie ! Je le verrai !",
+          "Là, plus de sanglots"
+        ]
+      }
+    }
+  ],
+  "createdAt": "2026-11-26",
+  "updatedAt": "2026-11-26"
+}

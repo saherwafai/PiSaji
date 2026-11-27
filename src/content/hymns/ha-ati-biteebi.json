@@ -1,0 +1,126 @@
+{
+  "id": "ha-ati-biteebi",
+  "type": "hymn",
+  "columns": 2,
+  "title": {
+    "en": "I Come with Spices",
+    "ar": "ها آتِي بِطِيبِي"
+  },
+  "tags": ["Mary Magdalene", "devotion", "hope", "perseverance", "resurrection"],
+  "slides": [
+    {
+      "id": "chorus",
+      "type": "chorus",
+      "content": {
+        "en": [
+          "She came with the spices to Thy tomb O Lord",
+          "Knowing not that Thou above the earth had soared",
+          "She came void of all hope",
+          "She came expecting death",
+          "Forgetting the Life-Giver",
+          "Who is the living bread"
+        ],
+        "ar": [
+          "ها آتِي بِطِيبِي فَوْقَ رَأْسِكَ",
+          "هَبْنِي الآنَ أَعْرِفْ حَقَّ قَدْرِكَ",
+          "عِوَضًا عَنْ شَوْكٍ فِي إِكْلِيلِكَ",
+          "وَاتْكِئَنَّ رَأْسِي عَلَى صَدْرِكَ"
+        ]
+      }
+    },
+    {
+      "id": "v1",
+      "type": "verse",
+      "number": 1,
+      "content": {
+        "en": [
+          "In trials and tribulations",
+          "Do we not do the same?",
+          "Looking at our errors,",
+          "Despairing in our blame?",
+          "How often do we wallow",
+          "Abandoning all hope?",
+          "As though on our own",
+          "With burden we could cope"
+        ],
+        "ar": [
+          "إِذْ كَسَرْتَ قَلْبَكَ مِنْ أَجْلِي أَنَا",
+          "هَا قَارُورَةَ الطِّيبِ أَكْسِرُهَا هُنَا",
+          "عِنْدَ قَدَمَيْكَ وَأَدْهِنْهُمَا",
+          "حَيْثَ رَاحَتِي لا وَلا عَنَاء"
+        ]
+      }
+    },
+    {
+      "id": "v2",
+      "type": "verse",
+      "number": 2,
+      "content": {
+        "en": [
+          "If Peter lost all hope",
+          "When Our Lord had exposed his sin",
+          "Luke would not report the three thousand he would win",
+          "If Paul considered nothing,",
+          "But his murderous past",
+          "Would his inspired letters to this generation last?",
+          "Moses' life was evil,",
+          "Every sin he did commit",
+          "But from this desert bandit,",
+          "A shining lamp was lit",
+          "If Mary, Egypt's harlot",
+          "Had not tried to win His grace",
+          "Would she now be in Heaven,",
+          "Would she have won the race?"
+        ],
+        "ar": [
+          "دَعْنِي أُكْرِمِ اسْمَكْ وَأَرْفَعُهُ الآنْ",
+          "لِئَلا تَمْضِي الْفُرْصَة وَيَنْتَهِي الزَّمَانْ",
+          "فَمَرْيَمْ وَحْدَهَا قَدْ فَازَتْ بِالنِّيشَانْ",
+          "وَطِيبُ الْمَرْيَمَاتِ فَاتَهُ الأَوَانْ"
+        ]
+      }
+    },
+    {
+      "id": "v3",
+      "type": "verse",
+      "number": 3,
+      "content": {
+        "en": [
+          "Our Lord set an example compelled we do the same",
+          "Fight, Strive, Persevere and on us will be no blame",
+          "If Our loving Saviour had not endured all pain",
+          "Would redemption and salvation ever be our gain"
+        ],
+        "ar": [
+          "دَعْنِي أُتْلِفْ نَفْسِي عِنْدَ قَدَمَيْكْ",
+          "وَأَحْظَى دَوَامًا بِمِلْءِ نَاظِرَيْكْ",
+          "وَأَسْعَى ضَعِيفًا وَأَسْتَنِدْ عَلَيْكْ",
+          "حَتَّى كُلُّ الْمَجْدِ يَرْجِعَنْ إِلَيْكْ"
+        ]
+      }
+    },
+    {
+      "id": "v4",
+      "type": "verse",
+      "number": 4,
+      "content": {
+        "en": [
+          "I come now with hope to Thy tomb O Lord",
+          "Knowing that in truth, above the earth Thou soared",
+          "I come now with joy",
+          "I come expecting life",
+          "(Knowing that through Thee,",
+          "I can endure all strife) x2"
+        ],
+        "ar": [
+          "لا يَكُنْ فِي قَلْبِي شَرِيكٌ لَكَ",
+          "لَكَ كُلُّ قَلْبِي لَكَ وَحْدَكَ",
+          "وَلْيَنْكَسِرْ قَلْبِي لِيُشْبِعْ قَلْبَكَ",
+          "وَكُلُّ شَهْوَتِي فِي مَجْدِكَ"
+        ]
+      }
+    }
+  ],
+  "createdAt": "2026-11-26",
+  "updatedAt": "2026-11-26"
+}

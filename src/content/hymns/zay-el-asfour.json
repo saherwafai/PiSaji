@@ -1,0 +1,143 @@
+{
+  "id": "zay-el-asfour",
+  "type": "hymn",
+  "columns": 2,
+  "title": {
+    "en": "Just Like a Bird",
+    "ar": "زي العصفور",
+    "fr": "Comme l'oiseau"
+  },
+  "subtitle": {
+    "en": "Zay El Asfour"
+  },
+  "tags": ["worship", "church", "house of god", "joy", "children"],
+  "defaultTemplateId": "rows",
+  "slides": [
+    {
+      "id": "chorus",
+      "type": "chorus",
+      "content": {
+        "en": [
+          "Just like the bird, when it found it's home,",
+          "Just like the happy dove,",
+          "Your house O Lord I love",
+          "Your house I love with honesty."
+        ],
+        "ar": [
+          "(زي العصفور ما وجد بيته",
+          "زي اليمامة الفرحانة",
+          "بيتك يا رب أنا حبيته",
+          "بيتك حبيته بأمانة)2"
+        ],
+        "fr": [
+          "Comme l'oiseau revient au nid",
+          "Ô tourterelle joyeuse",
+          "Dieu, Ta demeure me réjouit",
+          "Et Ta parole est heureuse"
+        ]
+      }
+    },
+    {
+      "id": "v1",
+      "type": "verse",
+      "number": 1,
+      "content": {
+        "en": [
+          "Your house is prayer, praise and candles,",
+          "Your house is love, light and peace,",
+          "Just as I love Your house O Lord,",
+          "I love You unto the end of day."
+        ],
+        "ar": [
+          "(بيتك صلاة وتهليل وشموع",
+          "بيتك محبة ونور وسلام",
+          "زي ما حبيت بيتك يا يسوع",
+          "حبيتك أنت مدى الأيام)2"
+        ],
+        "fr": [
+          "Dans Ta maison, les cierges brillent",
+          "Dans Ta maison pleine de joie",
+          "Dans Ta maison, on chante et prie",
+          "Agenouillés devant Ta croix"
+        ]
+      }
+    },
+    {
+      "id": "v2",
+      "type": "verse",
+      "number": 2,
+      "content": {
+        "en": [
+          "Your house is full of blessings,",
+          "Protected against all demons.",
+          "We celebrate there the liturgies,",
+          "They're prayed for all the saints."
+        ],
+        "ar": [
+          "(بيتك مليان من البركات",
+          "أمنته من كل الشياطين",
+          "يوماتي فيه القداسات",
+          "تتقام علشان القديسين)2"
+        ],
+        "fr": [
+          "Car Ta maison est mon abri",
+          "Loin du tumulte et des tourments",
+          "Vers Toi je tends, mon âme prie",
+          "S'élève au ciel comme l'encens"
+        ]
+      }
+    },
+    {
+      "id": "v3",
+      "type": "verse",
+      "number": 3,
+      "content": {
+        "en": [
+          "In Your house we read the Bible,",
+          "And learn there the nicest songs.",
+          "And hear there the blessed hymns,",
+          "And praise You all our lives."
+        ],
+        "ar": [
+          "(بيتك بنقرأ فيه أناجيل",
+          "ونحفظ فيه أجمل ألحان",
+          "ونسمع فيه أقدس تراتيل",
+          "ونسبحك طول الأزمان)2"
+        ],
+        "fr": [
+          "Et les icônes de Tes saints",
+          "Les anges prient Notre Seigneur",
+          "Jésus est là, je joins les mains",
+          "Jésus vient habiter mon cœur"
+        ]
+      }
+    },
+    {
+      "id": "v4",
+      "type": "verse",
+      "number": 4,
+      "content": {
+        "en": [
+          "Blessed are they who are blameless,",
+          "O Lord in Your house living.",
+          "Confirm me in Your luminous ways,",
+          "Forever and ever, Amen."
+        ],
+        "ar": [
+          "(طوباهم اللي في ديارك",
+          "اللي بلا عيب فيه سالكين",
+          "ثبتني في طريق أنوارك",
+          "إلى انقضاء الدهر آمين)2"
+        ],
+        "fr": [
+          "Heureux ceux qui, dans Ta demeure",
+          "Te prient et cherchent Ta Lumière",
+          "Tes lois je garde dans mon cœur",
+          "Ecoute et entends ma prièr"
+        ]
+      }
+    }
+  ],
+  "createdAt": "2026-11-26",
+  "updatedAt": "2026-11-26"
+}

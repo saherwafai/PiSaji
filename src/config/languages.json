@@ -1,0 +1,7 @@
+[
+  { "code": "en",  "label": "English",           "dir": "ltr", "sortLast": false },
+  { "code": "fr",  "label": "Français",           "dir": "ltr", "sortLast": false },
+  { "code": "de",  "label": "Deutsch",            "dir": "ltr", "sortLast": false },
+  { "code": "cop", "label": "ϯⲙⲉⲧⲣⲉⲙⲛ̀ⲭⲏⲙⲓ",    "dir": "ltr", "sortLast": false },
+  { "code": "ar",  "label": "العربية",            "dir": "rtl", "sortLast": true  }
+]

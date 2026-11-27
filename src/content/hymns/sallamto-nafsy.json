@@ -1,0 +1,197 @@
+{
+  "id": "sallamto-nafsy",
+  "type": "hymn",
+  "columns":2,
+  "title": {
+    "en": "I Place My Soul Into Your Hands",
+    "ar": "سلمت نفسي في يديك",
+    "fr": "Prends mon âme entre Tes mains"
+  },
+  "subtitle": {
+    "en": "Sallamto Nafsy Fi Yadeik"
+  },
+  "tags": ["trust", "devotion", "peace", "eucharist"],
+  "defaultTemplateId": "rows-dark",
+  "slides": [
+    {
+      "id": "v1",
+      "type": "verse",
+      "number": 1,
+      "content": {
+        "en": [
+          "I place my soul into your hands",
+          "my Lord Jesus Christ",
+          "Lead me cause I depend on you",
+          "lead me and I'll serve you",
+          "Please be my guide in every way",
+          "be my guard I won't go astray",
+          "Sanctify my hearts and my needs",
+          "until I see you Lord"
+        ],
+        "ar": [
+          "سلمت نفسي في يديك",
+          "يا سيدي يسوع",
+          "قدني فتكلاني عليك",
+          "كي أخدمَ الجموع",
+          "كن حارسي من الضلال",
+          "كن مرشدي في كل حال",
+          "والقلب قدس والفِعَال",
+          "حتى أرى يسوع"
+        ],
+        "fr": [
+          "Tiens prends mon âme entre Tes mains",
+          "Ô mon Seigneur Jésus",
+          "Mes pas Tu guides, prends ma main",
+          "Ta voix, j'ai reconnu",
+          "Et quand Satan me tromperait",
+          "Rien que Ta voix, j'écouterai",
+          "Ta voix d'Amour, de Joie et Paix",
+          "Afin de voir Jésus"
+        ]
+      }
+    },
+    {
+      "id": "chorus",
+      "type": "chorus",
+      "content": {
+        "en": [
+          "As you have always said",
+          "O source of all goodness",
+          "Come unto me O you weary",
+          "Come on to me and you'll find rest",
+          "Come onto me I am the Way",
+          "I am the Truth and Life"
+        ],
+        "ar": [
+          "قد قلتَ قبل الآن",
+          "يا منبع الإحسان",
+          "يا مُتعب القلبِ تعالْ",
+          "امكث معي حتى تنالْ",
+          "هيا ففي قربي المنالْ",
+          "للخير في يسوع"
+        ],
+        "fr": [
+          "Ô source de tout bien",
+          "C'est Toi qui nous préviens",
+          "« Venez à Moi, vous qui peinez",
+          "Car votre joug, Je l'ai porté",
+          "Et Ma douceur, l'a allégé »",
+          "La joie est en Jésus"
+        ]
+      }
+    },
+    {
+      "id": "v2",
+      "type": "verse",
+      "number": 2,
+      "content": {
+        "en": [
+          "When my life gets filled with worries",
+          "and darkness overwhelms",
+          "The clouds will be dispersed away",
+          "by you O Prince of Peace",
+          "You are my shield you are my hope",
+          "you are my strength you are my goal",
+          "You are the perfect love O Lord",
+          "of whom than shall I fear"
+        ],
+        "ar": [
+          "إن نغصت عيشي الهموم",
+          "أو إن دنا الظلام",
+          "ستنجلي كلُّ الغيوم",
+          "من مانحِ السلام",
+          "الربُّ حصني والأمل",
+          "الربُّ إن قال فعل",
+          "والحب فيه مُكتمِل",
+          "لذا أرى يسوع"
+        ],
+        "fr": [
+          "Quand la détresse et l'amertume",
+          "Ont obscurci mon cœur",
+          "Ta Paix dissipera les brumes",
+          "Et chassera la peur",
+          "Car le Seigneur est mon Berger",
+          "Et Son bâton m'a rassuré",
+          "Vallée de l'ombre est traversée",
+          "Et je verrai Jésus"
+        ]
+      }
+    },
+    {
+      "id": "v3",
+      "type": "verse",
+      "number": 3,
+      "content": {
+        "en": [
+          "You are my shepherd I'll not want",
+          "lead me to still waters",
+          "Restore my soul I'm calling you",
+          "lead me to righteousness",
+          "Though I walk through the Death Valley",
+          "with you I will fear no evil",
+          "You are my comfort staff and rod",
+          "all the days of my life"
+        ],
+        "ar": [
+          "ربي امتلكني واهدِني",
+          "للخير يا منان",
+          "أدعوك فاسمع وارويني",
+          "من نبعك الملآن",
+          "كي ما أعودَ من جديد",
+          "أسعى وأطلبَ المزيد",
+          "من نعمةِ العهدِ الجديد",
+          "حتى أرى يسوع"
+        ],
+        "fr": [
+          "Possède-moi, inspire-moi",
+          "Ô Dieu, pour Te servir",
+          "Car je T'implore, écoute-moi",
+          "Ton cœur ne peut tarir",
+          "Car à Ta source, je veux boire",
+          "A Ta parole, je veux croire",
+          "Sur Ton chemin, je vais Te voir",
+          "Ce Chemin est Jésus"
+        ]
+      }
+    },
+    {
+      "id": "v4",
+      "type": "verse",
+      "number": 4,
+      "content": {
+        "en": [
+          "Come take your cross and follow me",
+          "Fear not I am with thee",
+          "Cheer up I've overcome the world",
+          "your tears I'll wipe away",
+          "I showed you my love on the cross",
+          "and if your faithful unto death",
+          "I will give you eternal life",
+          "come now and follow me"
+        ],
+        "ar": [
+          "وحينما يدنو الختام",
+          "وتنتهي الأيام",
+          "يقودني رب الأنام",
+          "في موطن السلام",
+          "ويمسح الدمع الصبيب",
+          "ويسعد القلب الكئيب",
+          "إذ حبه لي في الصليب",
+          "وبري في يسوع"
+        ],
+        "fr": [
+          "Et à l'approche de ma fin",
+          "Au terme de mes jours",
+          "Quand Il viendra et de Sa main",
+          "Me prendre pour toujours",
+          "Dans la demeure de la Joie",
+          "Là où les larmes n'ont plus droit",
+          "Là où nous a portés Sa croix",
+          "C'est là où est Jésus"
+        ]
+      }
+    }
+  ],
+  "createdAt": "2026-11-25",
+  "updatedAt": "2026-11-25"
+}

@@ -1,0 +1,117 @@
+{
+  "id": "ilahi-ilahi",
+  "type": "hymn",
+  "columns": 2,
+  "title": {
+    "ar": "إِلٰهِي إِلٰهِي كُنْ قَائِدِي",
+    "fr": "Conduis-moi où Tu veux"
+  },
+  "tags": ["cross", "passion", "guidance", "lent"],
+  "defaultTemplateId": "rows",
+  "slides": [
+    {
+      "id": "chorus",
+      "type": "chorus",
+      "content": {
+        "ar": [
+          "(إِلٰهِي إِلٰهِي كُنْ قَائِدِي",
+          "فِي مَسِيرَةِ الصَّلْبِ لِأَقْتَدِي)2",
+          "(أَرَاكَ ضَعِيفًا وَأَنْتَ الْقَوِيّ",
+          "تَصْفَحُ وَتَغْفِر لِكُلِّ مُعْتَدِ)2"
+        ],
+        "fr": [
+          "Conduis-moi où Tu veux",
+          "Tu es mon seul Ami, mon Dieu",
+          "Car dans ma détresse",
+          "Tu es mon secours",
+          "Chez Toi je me presse",
+          "Et vers Toi j'accours"
+        ]
+      }
+    },
+    {
+      "id": "v1",
+      "type": "verse",
+      "number": 1,
+      "content": {
+        "ar": [
+          "(اِفْعَلْ بِي مَا تُرِيد",
+          "أَنْتَ رَفِيقِيَ الْوَحِيد)2",
+          "(قَدْ صِرْتَ مَلْجَإِي فِي كُلِّ ضِيق",
+          "أُسْرِع إِلَيْكَ وَأَحْتَمِي فِيك)2"
+        ],
+        "fr": [
+          "Dieu ô Dieu, mon guide",
+          "Viens, conduis-moi",
+          "Sur la voie aride",
+          "Qui mène à Ta Croix",
+          "Nos péchés, Tu portes",
+          "Puissant Rédempteur",
+          "Ta douceur est forte",
+          "Pardonne aux pécheurs"
+        ]
+      }
+    },
+    {
+      "id": "v2",
+      "type": "verse",
+      "number": 2,
+      "content": {
+        "ar": [
+          "(هَا صَلِيبَ الْعَارِ قَدْ حَمَلْتَهُ",
+          "بِكُلِّ فَخَارٍ قَدْ رَفَعْتَهُ)2",
+          "(إِلَى الْجُلْجُثَة حَيْثُ وَضَعْتَهُ",
+          "عَلَى رَبْوَةٍ عَالِيَة قَدْ ثَبَّتَّهُ)2"
+        ],
+        "fr": [
+          "Vois la Croix honteuse",
+          "Jusqu'au Golgotha",
+          "Lourde et douloureuse",
+          "Fier, Tu la portas",
+          "Haut et bien visible",
+          "Elle a proclamé",
+          "« Christ, Ta mort terrible",
+          "Nous a rachetés »"
+        ]
+      }
+    },
+    {
+      "id": "v3",
+      "type": "verse",
+      "number": 3,
+      "content": {
+        "ar": [
+          "(قَدْ وَضَعْتَ ذَاتَك عَلَى صَلِيبِ الْعَار",
+          "مُسْتَسْلِمًا لَهُ بِكُلِّ إِصْرَار)2",
+          "(أسمع دقّة قلبَك مع دقّة المِسمار",
+          "تُعلن ليَّ حُبَّك يَا قُدُّوس يَا بَارّ)2"
+        ],
+        "fr": [
+          "Ô supplice ignoble",
+          "Ils T'ont crucifié",
+          "Par amour si noble",
+          "Tu T'es sacrifié",
+          "Mes oreilles entendent",
+          "Les coups de Ton cœur",
+          "Le marteau qui scande",
+          "Les coups des pécheurs"
+        ]
+      }
+    },
+    {
+      "id": "v4",
+      "type": "verse",
+      "number": 4,
+      "content": {
+        "ar": [
+          "(يَا لَهُ مِنْ عمَل سِرِّي إِلٰهِي عَجِيب",
+          "أَصِيرُ شَرِيكًا فِي طَبِيعَةِ الْحَبِيب)2",
+          "(هَمَسَاتُ حُبّه لِلْقَلْبِ تُذِيب",
+          "صِرْتُ لَهُ أَسِيرًا أَخَذْتُه لِيَ نَصِيب)2"
+        ]
+      }
+    }
+  ],
+  "createdAt": "2026-11-26",
+  "updatedAt": "2026-11-26"
+}

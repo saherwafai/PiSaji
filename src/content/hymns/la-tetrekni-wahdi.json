@@ -1,0 +1,164 @@
+{
+  "id": "la-tetrekni-wahdi",
+  "type": "hymn",
+  "columns": 2,
+  "title": {
+    "en": "Don't Leave Me Alone",
+    "ar": "لا تتركني وحدي",
+    "fr": "Jamais ne m'abandonne"
+  },
+  "tags": ["guidance", "trust", "prayer", "shepherd"],
+  "defaultTemplateId": "rows",
+  "slides": [
+    {
+      "id": "chorus",
+      "type": "chorus",
+      "content": {
+        "en": [
+          "(I am o lord without you", "nothing at all) (2x)",
+          ["(So take my right hand ", " o lord and guide me ", " in your way forever) (2x)"]
+        ],
+        "ar": [
+          ["أنا يا ربُّ دونَك",
+          "لا شيء أبدًا",
+          "أنا يا ربُّ دونَك",
+          "لا شيء أبدًا"],
+          ["(فأمسك يميني",
+          "ربي واهديني",
+          "في طريقي دائمًا)2"]
+        ],
+        "fr": [
+          "Sans Toi ô Dieu je ne suis rien",
+          "Jésus, viens prends ma main",
+          ["Toi Tu me guides",
+          " La Voie limpide",
+          " Jésus est Ton Chemin"]
+        ]
+      }
+    },
+    {
+      "id": "v1",
+      "type": "verse",
+      "number": 1,
+      "content": {
+        "en": [
+          "No don't leave me alone, O my faithful shepard.",
+          "Guide me dear master and be unto me a helper."
+        ],
+        "ar": [
+          "(لا لا تتركني وحدي",
+          "يا راعيَّ الأمين",
+          "قُدني أنت يا ربي",
+          "وسِر معي يا معين)2"
+        ],
+        "fr": [
+          "Jamais ne m'abandonne",
+          "Ô Bon Pasteur si doux",
+          "Ta voix en moi résonne",
+          "Je la suivrai partout"
+        ]
+      }
+    },
+    {
+      "id": "v2",
+      "type": "verse",
+      "number": 2,
+      "content": {
+        "en": [
+          "And don't leave me alone in the midst of this darkness",
+          "Let your bright face guide me O lord unto peace."
+        ],
+        "ar": [
+          "(ولا تتركني وحدي",
+          "في وسط الظلام",
+          "اجعل وجهك يقودني",
+          "يا رب للسلام)2"
+        ],
+        "fr": [
+          "Jamais ne m'abandonne",
+          "Là dans la nuit si noire",
+          "Ma main, je Te la donne",
+          "Ta face, je veux voir"
+        ]
+      }
+    },
+    {
+      "id": "v3",
+      "type": "verse",
+      "number": 3,
+      "content": {
+        "en": [
+          "No don't leave me alone but hear my prayers",
+          "And be there for me lord for the rest of my life"
+        ],
+        "ar": [
+          "(ولا تتركني وحدي",
+          "بل اسمع صلاتي",
+          "وقِف أنت بجنبي",
+          "ربي كل حياتي)2"
+        ]
+      }
+    },
+    {
+      "id": "v4",
+      "type": "verse",
+      "number": 4,
+      "content": {
+        "en": [
+          "And don't leave me alone because of my sins",
+          "But forgive me o lord and accept my repentance"
+        ],
+        "ar": [
+          "(ولا تتركني وحدي",
+          "من أجل خطاياي",
+          "بل سامحني يا ربي",
+          "إن زلّت قدماي)2"
+        ],
+        "fr": [
+          "Jamais ne m'abandonne",
+          "Car oui, je suis pécheur",
+          "Mais Toi Tu me pardonnes",
+          "Et repenti, je pleure"
+        ]
+      }
+    },
+    {
+      "id": "v5",
+      "type": "verse",
+      "number": 5,
+      "content": {
+        "en": [
+          "No don't leave me alone in the midst of this world",
+          "But Come quickly O Lord and take me to heaven"
+        ],
+        "ar": [
+          "(ولا تتركني وحدي",
+          "في وسط الخطاة",
+          "بل تعال يا ربي",
+          "وخذني للسما)2"
+        ],
+        "fr": [
+          "Jamais ne m'abandonne",
+          "Ô viens guider mes pas",
+          "Et quand mon heure sonne",
+          "Jésus, Tu me prendras"
+        ]
+      }
+    },
+    {
+      "id": "v6",
+      "type": "verse",
+      "number": 6,
+      "content": {
+        "ar": [
+          "(ولا تتركني وحدي",
+          "من أجل حبك",
+          "بل أدخلني يا ربي",
+          "في جرح جنبك)2"
+        ]
+      }
+    }
+  ],
+  "createdAt": "2026-11-26",
+  "updatedAt": "2026-11-26"
+}

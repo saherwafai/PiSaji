@@ -1,0 +1,12 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <script>
+      const path = window.location.pathname.replace('/PiSaji', '') || '/'
+      const search = window.location.search
+      const hash = window.location.hash
+      window.location.replace('/PiSaji/?redirect=' + encodeURIComponent(path + search + hash))
+    </script>
+  </head>
+</html>

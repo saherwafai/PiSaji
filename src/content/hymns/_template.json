@@ -1,0 +1,89 @@
+{
+  "id": "hymn-id-lowercase-with-dashes",
+  "type": "hymn",
+  "title": {
+    "en": "English Title",
+    "ar": "العنوان بالعربي",
+    "fr": "Titre en Français"
+  },
+  "subtitle": {
+    "en": "Transliteration or alternate title"
+  },
+  "tags": ["tag1", "tag2"],
+  "defaultTemplateId": "rows-dark",
+  "slides": [
+    {
+      "id": "v1",
+      "type": "verse",
+      "number": 1,
+      "content": {
+        "en": [
+          "First line of verse 1",
+          "Second line of verse 1",
+          "Third line of verse 1",
+          "Fourth line of verse 1"
+        ],
+        "ar": [
+          "السطر الأول",
+          "السطر الثاني",
+          "السطر الثالث",
+          "السطر الرابع"
+        ],
+        "fr": [
+          "Première ligne",
+          "Deuxième ligne",
+          "Troisième ligne",
+          "Quatrième ligne"
+        ]
+      }
+    },
+    {
+      "id": "chorus",
+      "type": "chorus",
+      "content": {
+        "en": [
+          "First line of chorus",
+          "Second line of chorus",
+          "Third line of chorus"
+        ],
+        "ar": [
+          "السطر الأول من اللازمة",
+          "السطر الثاني من اللازمة",
+          "السطر الثالث من اللازمة"
+        ],
+        "fr": [
+          "Première ligne du refrain",
+          "Deuxième ligne du refrain",
+          "Troisième ligne du refrain"
+        ]
+      }
+    },
+    {
+      "id": "v2",
+      "type": "verse",
+      "number": 2,
+      "content": {
+        "en": [
+          "First line of verse 2",
+          "Second line of verse 2",
+          "Third line of verse 2",
+          "Fourth line of verse 2"
+        ],
+        "ar": [
+          "السطر الأول",
+          "السطر الثاني",
+          "السطر الثالث",
+          "السطر الرابع"
+        ],
+        "fr": [
+          "Première ligne",
+          "Deuxième ligne",
+          "Troisième ligne",
+          "Quatrième ligne"
+        ]
+      }
+    }
+  ],
+  "createdAt": "YYYY-MM-DD",
+  "updatedAt": "YYYY-MM-DD"
+}

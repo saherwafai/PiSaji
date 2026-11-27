@@ -1,0 +1,158 @@
+{
+  "id": "lam-tara-ayn",
+  "type": "hymn",
+  "title": {
+    "en": "No Eye Has Seen",
+    "ar": "لم تر عين"
+  },
+  "tags": ["power", "salvation", "redemption", "God's greatness"],
+  "slides": [
+    {
+      "id": "chorus",
+      "type": "chorus",
+      "content": {
+        "en": ["No eye has seen, another God like You"],
+        "ar": [
+          "(لَمْ تَرَ عَيْنٌ",
+          "إِلهًا غَيْرَكَ)2"
+        ]
+      }
+    },
+    {
+      "id": "v1",
+      "type": "verse",
+      "number": 1,
+      "content": {
+        "en": [
+          "(No eye has seen another God like You",
+          "Who opens the jails and shatters the chains) (repeat)",
+          "Who parts the sea, and behold gives the power",
+          "No mountains or barriers stand in His way"
+        ],
+        "ar": [
+          "(لَمْ تَرَ عَيْنٌ",
+          "إِلهًا غَيْرَكَ",
+          "يَفْتَحُ السِّجْنَ",
+          "وَيَنْزِعُ الْقُيُودْ)2",
+          "وَيَشُقُّ الْغَمْرَ",
+          "فَإِذَا طَرِيقْ",
+          "لا تَعُوقُهُ",
+          "جِبَالٌ أَوْ سُدُودْ"
+        ]
+      }
+    },
+    {
+      "id": "v2",
+      "type": "verse",
+      "number": 2,
+      "content": {
+        "en": [
+          "(Who else but You, do appear in our pains",
+          "Or rescue our souls, from the lions den) (repeat)",
+          "Who lights the way, when the darkness comes,",
+          "With a blaze that appears in a pillar of smoke"
+        ],
+        "ar": [
+          "(مَنْ سِوَاكَ",
+          "يَتَرَاءَى فِي الأتُونْ",
+          "أَوْ يُنَجِّي النَّفْسَ",
+          "مِنْ جُبِّ الأسُودْ)2",
+          "مَنْ يُنِيرُ الْقَفْرَ",
+          "إِنْ حَلَّ الظَّلامْ",
+          "بِلَهِيبِ حُبٍّ",
+          "فِي صُورَةْ عَمُودْ"
+        ]
+      }
+    },
+    {
+      "id": "v3",
+      "type": "verse",
+      "number": 3,
+      "content": {
+        "en": [
+          "(Who else but you, went to Calvary",
+          "Who else paid my debts, carried my iniquities) (repeat)",
+          "That you promised me you're coming very soon",
+          "To take me to heaven for eternity."
+        ],
+        "ar": [
+          "(كَمْ تَأَلَّمْتَ",
+          "عَلَى عُودِ الصَّلِيبْ",
+          "كَيْ تُعِدَّ لِي",
+          "مَكَانًا فِي الْخُلُودْ)2",
+          "وَوَعَدْتَنِي سَتَأْتِي",
+          "عَنْ قَرِيبْ",
+          "وَتَهَبْنِي ثِقْلَ",
+          "مَجْدٍ بِالصُّعُودْ"
+        ]
+      }
+    },
+    {
+      "id": "v4",
+      "type": "verse",
+      "number": 4,
+      "content": {
+        "ar": [
+          "(لم تر عين إلهًا غيرك",
+          "يكشف لنا عن سر غناه)2",
+          "ويزيل كل ظلمة العيون",
+          "حينما نحفظ ونعمل وصاياه"
+        ]
+      }
+    },
+    {
+      "id": "v5",
+      "type": "verse",
+      "number": 5,
+      "content": {
+        "ar": [
+          "(لم تكن عيناي يا ربي تراك",
+          "فخطاياي تحجب رؤياك)2",
+          "فأنا مولود أعمى من زمان",
+          "فأطلي بالطين عيناي بيداك"
+        ]
+      }
+    },
+    {
+      "id": "v6",
+      "type": "verse",
+      "number": 6,
+      "content": {
+        "ar": [
+          "(كم غمرتني بحبك العجيب",
+          "وأسرتني فلك أنا أسير)2",
+          "فخرجت أخبر عنك الآخرين",
+          "كنت أعمى والآن أنا بصير"
+        ]
+      }
+    },
+    {
+      "id": "v7",
+      "type": "verse",
+      "number": 7,
+      "content": {
+        "ar": [
+          "لم تر عينٌ إلهًا مثلك",
+          "يمسح الدمع ويسمع الأنين",
+          "ويريح النفس من كل الهموم",
+          "ويقودها لشخصه الأمين"
+        ]
+      }
+    },
+    {
+      "id": "v8",
+      "type": "verse",
+      "number": 8,
+      "content": {
+        "ar": [
+          "كم هو عظيم موتك",
+          "لم يدنو الفساد من جسدك",
+          "من سواك يفتح القيود",
+          "من يطلق الخاطئ بكل سرور"
+        ]
+      }
+    }
+  ],
+  "createdAt": "2026-11-26",
+  "updatedAt": "2026-11-26"
+}

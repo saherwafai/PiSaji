@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-primary: 220 38 38;
+    --color-bg: 15 15 20;
+    --color-surface: 24 24 32;
+    --color-border: 55 55 70;
+    --color-text: 230 230 240;
+    --color-muted: 140 140 160;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    @apply bg-[rgb(var(--color-bg))] text-[rgb(var(--color-text))] antialiased;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+  }
+
+  [lang="ar"], [dir="rtl"] {
+    font-family: 'Cairo', 'Noto Sans Arabic', sans-serif;
+    direction: rtl;
+  }
+
+  [lang="cop"] {
+    font-family: 'Noto Sans Coptic', 'Segoe UI', sans-serif;
+  }
+
+  [lang="fr"] {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+  }
+}

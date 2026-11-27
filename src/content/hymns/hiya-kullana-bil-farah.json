@@ -1,0 +1,108 @@
+{
+  "id": "hiya-kullana-bil-farah",
+  "type": "hymn",
+  "columns": 2,
+  "title": {
+    "ar": "هيا كلنا بالفرح",
+    "fr": "Christ revient, gloire éclatante"
+  },
+  "tags": ["second coming", "rapture", "joy", "crown", "heaven", "hope"],
+  "slides": [
+    {
+      "id": "chorus",
+      "type": "chorus",
+      "content": {
+        "ar": [
+          "سوف يأتي في بهائه",
+          "(يخطف المنتظرين)2",
+          "ندخل إلى سمائه",
+          "(نلبس التاج الثمين)2"
+        ],
+        "fr": [
+          "Christ revient, gloire éclatante",
+          "Tu arrives et les ravis (bis)",
+          "Les élus vainqueurs qui chantent",
+          "Couronnés au Paradis (bis)"
+        ]
+      }
+    },
+    {
+      "id": "v1",
+      "type": "verse",
+      "number": 1,
+      "content": {
+        "ar": [
+          "هيا كلنا بالفرح",
+          "ولماذا الاكتئاب",
+          "برهةً ويأتي ربي",
+          "نلتقيه في السحاب"
+        ],
+        "fr": [
+          "Plus de larmes, plus de peines",
+          "Près de Lui tout n'est que joie",
+          "De Sa main Il nous entraîne",
+          "Où nous a menés Sa croix"
+        ]
+      }
+    },
+    {
+      "id": "v2",
+      "type": "verse",
+      "number": 2,
+      "content": {
+        "ar": [
+          "عن قريبٍ نلتقيه",
+          "نستريح في حماه",
+          "نترك همومَ الأرض",
+          "ومتاعبَ الحياة"
+        ],
+        "fr": [
+          "Près de Toi honneur et gloire",
+          "Car Ta croix ils ont porté",
+          "Tes paroles ils ont pu croire",
+          "Sur Ta Voie ils ont marché"
+        ]
+      }
+    },
+    {
+      "id": "v3",
+      "type": "verse",
+      "number": 3,
+      "content": {
+        "ar": [
+          "إنه يومٌ عظيمٌ",
+          "يومَ أنظرُ الحبيب",
+          "من وفى دَيني مهانًا",
+          "وارتضى حَملَ الصليب"
+        ],
+        "fr": [
+          "Seigneur Tu es ma Lumière",
+          "Je Te cherche et tends vers Toi",
+          "Créateur de Ciel et terre",
+          "Près de Toi beauté et joie"
+        ]
+      }
+    },
+    {
+      "id": "v4",
+      "type": "verse",
+      "number": 4,
+      "content": {
+        "ar": [
+          "أشتهي يا ربّ يومًا",
+          "أن أكونَ قربَك",
+          "ها حياتي لك أهدي",
+          "والقلبَ سلمتك"
+        ],
+        "fr": [
+          "Tout ce qui respire et chante",
+          "Tout ce qui fleurit et croît",
+          "La clarté éblouissante",
+          "Pour Ta gloire se déploient"
+        ]
+      }
+    }
+  ],
+  "createdAt": "2026-11-26",
+  "updatedAt": "2026-11-26"
+}

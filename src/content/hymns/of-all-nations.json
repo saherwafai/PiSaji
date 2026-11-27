@@ -1,0 +1,163 @@
+{
+  "id": "of-all-nations",
+  "type": "hymn",
+  "columns": 3,
+  "title": {
+    "en": "Of All Nations, Of All Tribes",
+    "ar": "من كل الأمم",
+    "fr": "De toute nation"
+  },
+  "subtitle": {
+    "en": "Mn Kol El Omam"
+  },
+  "tags": ["martyrs", "saints", "revelation"],
+  "defaultTemplateId": "rows-dark",
+  "slides": [
+    {
+      "id": "chorus",
+      "type": "chorus",
+      "content": {
+        "en": [
+          ["Of all nations", "Of all tribes", "of all people"],
+          ["Of all nations", "of all tribes", "of all tongues"],
+          ["(Before the throne stand", "myriads, of myriads)2"],
+          ["(Coming from everywhere)2"]
+        ],
+        "ar": [
+          ["من كل الأمم", "من كل القبائل", "من كل الشعوب"],
+          ["من كل الأمم", "من كل القبائل", "من كل لسان"],
+          ["(أمام العرش وقوف", "ربوات ألوف ألوف)2"],
+          ["(جايين من كل مكان)2"]
+        ],
+        "fr": [
+          ["De toute nation", "De toute la terre", "Des peuples lointains"],
+          ["De toute nation", "De toute la terre", "Des langues sans fin"],
+          ["Au trône, agenouillés", "Par centaines et par milliers"],
+          ["Surgis de toute nation (bis)"]
+        ]
+      }
+    },
+    {
+      "id": "v1",
+      "type": "verse",
+      "number": 1,
+      "content": {
+        "en": [
+          ["Coming from ailing and pain,", "coming from life of distain"],
+          ["Dressed in heavenly array,", "and on the strings they play"],
+          ["(They were the ones he saved", "with the blood he gave)2"],
+          ["I saw the waving,", "as they came this way"]
+        ],
+        "ar": [
+          ["جايين من ضيق وأنين", "جايين من ظلم سنين"],
+          ["لابسين متسربلين", "وعلى القيثارات عازفين"],
+          ["(دول المفديين", "بالدم الثمين)2"],
+          ["شفتهم هاتفين", "وهم جايين"]
+        ],
+        "fr": [
+          ["Du fond de leur souffrance", "Ils peinent avec patience"],
+          ["Dans leurs tuniques blanches", "Ils chantent l'espérance"],
+          ["Peuple racheté", "Par le Sang sacré"],
+          ["Au loin je les vois", "Transportés de joie"]
+        ]
+      }
+    },
+    {
+      "id": "v2",
+      "type": "verse",
+      "number": 2,
+      "content": {
+        "en": [
+          ["Before judges they stand,", "in chains they tied their hands"],
+          ["Injustice they bore too,", "with their eyes highly aimed"],
+          ["(They were the ones he saved", "with the blood he gave)2"],
+          ["I saw them thanking,", "as they came this way"]
+        ],
+        "ar": [
+          ["أمام الطغاة واقفين", "يتحاكموا وهمَ صامتين"],
+          ["ع الظلم كمان صابرين", "ودول للسما ناظرين"],
+          ["(دول المفديين", "بالدم الثمين)2"],
+          ["شفتهم شاكرين", "وهم جايين"]
+        ],
+        "fr": [
+          ["Traînés par les tyrans", "Punis injustement"],
+          ["Endurent les tourments", "Regardent au Ciel, confiants"],
+          ["Peuple racheté", "Par le Sang sacré"],
+          ["Au loin je les vois", "Rendre grâce au Roi"]
+        ]
+      }
+    },
+    {
+      "id": "v3",
+      "type": "verse",
+      "number": 3,
+      "content": {
+        "en": [
+          ["In the furnace they stroll,", "in prison as if at home"],
+          ["In the spirit they felt consoled,", "in Christ they were absorbed"],
+          ["(They were the ones he saved", "with the blood he gave)2"],
+          ["I saw them cheering,", "as they came this way"]
+        ],
+        "ar": [
+          ["وسط الأتون ماشيين", "جوه السجون راضيين"],
+          ["بالروح متعزيين", "وبيسوع مسبيين"],
+          ["(دول المفديين", "بالدم الثمين)2"],
+          ["شفتهم فرحين", "وهم جايين"]
+        ],
+        "fr": [
+          ["Dans la fournaise ardente", "Les chaînes et la tourmente"],
+          ["Dans leur exil, ils chantent", "En Christ, leur foi est grande"],
+          ["Peuple racheté", "Par le Sang sacré"],
+          ["Au loin je les vois", "Transportés de joie"]
+        ]
+      }
+    },
+    {
+      "id": "v4",
+      "type": "verse",
+      "number": 4,
+      "content": {
+        "en": [
+          ["Despised and hated they were,", "in grief they always stayed"],
+          ["Safety and peace they had,", "as they offered their praise"],
+          ["(They were the ones he saved", "with the blood he gave)2"],
+          ["I saw them victorious,", "as they came this way"]
+        ],
+        "ar": [
+          ["بهوان وآلام عايشين", "وصعاب وعذاب شايفين"],
+          ["بأمان وسلام شاعرين", "وصوت التهليل رافعين"],
+          ["(دول المفديين", "بالدم الثمين)2"],
+          ["شفتهم غالبين", "وهم جايين"]
+        ]
+      }
+    },
+    {
+      "id": "v5",
+      "type": "verse",
+      "number": 5,
+      "content": {
+        "ar": [
+          ["ترس الإيمان ماسكين", "خوذة الخلاص حاملين"],
+          ["قوات العدو غالبين", "وأمجاد السما وارثين"],
+          ["(دول المفديين", "بالدم الثمين)2"],
+          ["شفتهم واقفين", "وهم جايين"]
+        ]
+      }
+    },
+    {
+      "id": "v6",
+      "type": "verse",
+      "number": 6,
+      "content": {
+        "ar": [
+          ["بيض الثياب لابسين", "ولبيت الآب رايحين"],
+          ["دا ملايكة وقديسين", "بصوت الترحيب قابلين"],
+          ["(دول المفديين", "بالدم الثمين)2"],
+          ["شفتهم كاملين", "وهم جايين"]
+        ]
+      }
+    }
+  ],
+  "createdAt": "2024-01-01",
+  "updatedAt": "2026-11-26"
+}
