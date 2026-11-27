@@ -5,7 +5,7 @@ import PresentationView from './components/presentation/PresentationView'
 
 export default function App() {
   return (
-    <BrowserRouter basename="/PiSaji">
+    <BrowserRouter>
       <Routes>
         <Route path="/" element={<LibraryPage />} />
         <Route path="/item/:id" element={<ItemPage />} />

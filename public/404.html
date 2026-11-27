@@ -3,10 +3,10 @@
   <head>
     <meta charset="utf-8" />
     <script>
-      const path = window.location.pathname.replace('/PiSaji', '') || '/'
+      const path = window.location.pathname || '/'
       const search = window.location.search
       const hash = window.location.hash
-      window.location.replace('/PiSaji/?redirect=' + encodeURIComponent(path + search + hash))
+      window.location.replace('/?redirect=' + encodeURIComponent(path + search + hash))
     </script>
   </head>
 </html>

@@ -7,7 +7,7 @@
     <title>PiSaji</title>
     <script>
       const redirect = new URLSearchParams(window.location.search).get('redirect')
-      if (redirect) window.history.replaceState(null, '', '/PiSaji' + redirect)
+      if (redirect) window.history.replaceState(null, '', redirect)
     </script>
   </head>
   <body>
