@@ -60,8 +60,9 @@ export interface RawContentItem {
 }
 
 // Runtime shape — languages derived automatically from slide content keys
-export interface ContentItem extends RawContentItem {
+export interface ContentItem extends Omit<RawContentItem, 'slides'> {
   languages: Language[]
+  slides: Slide[]
 }
 
 export type LayoutType =

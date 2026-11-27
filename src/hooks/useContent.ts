@@ -22,7 +22,10 @@ function normalizeSlide(raw: RawSlide): Slide {
   }
 
   return {
-    ...raw,
+    id: raw.id,
+    type: raw.type,
+    ...(raw.number !== undefined ? { number: raw.number } : {}),
+    ...(raw.label ? { label: raw.label as Slide['label'] } : {}),
     content,
     ...(Object.keys(contentGroups).length > 0 ? { contentGroups } : {}),
   }
